@@ -11,9 +11,9 @@ Steps to publish the theme -
 
   4. Download theme's zip files using the below links.
 
-	https://github.com/vinsol-spree-contrib/theme-ClassicWhite/archive/3-3-bump.zip 
+	  https://github.com/vinsol-spree-contrib/theme-ClassicWhite/archive/3-3-bump.zip 
 
-	https://github.com/vinsol-spree-contrib/theme-BigShop/archive/3-3-bump.zip
+	  https://github.com/vinsol-spree-contrib/theme-BigShop/archive/3-3-bump.zip
 
         https://github.com/vinsol-spree-contrib/theme-LatticeTheme/archive/3-3-bump.zip
         
