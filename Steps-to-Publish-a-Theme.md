@@ -1,4 +1,3 @@
-Steps to publish the theme -
 
   1. Deploy the application using the heroku button.
 
