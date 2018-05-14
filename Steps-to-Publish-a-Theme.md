@@ -21,6 +21,8 @@
         https://github.com/vinsol-spree-contrib/theme-OnlineStore/archive/3-3-bump.zip
  
         https://github.com/vinsol-spree-contrib/theme-Unite/archive/3-3-bump.zip
+        
+        https://github.com/vinsol-spree-contrib/theme-Matrix/archive/3-3-bump.zip
 
   5. Upload the theme's zip file.
 
