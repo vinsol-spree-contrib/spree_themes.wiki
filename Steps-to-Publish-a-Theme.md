@@ -27,6 +27,8 @@
         https://github.com/vinsol-spree-contrib/theme-CrownTheme-2/archive/3-3-bump.zip
 
         https://github.com/vinsol-spree-contrib/theme-Shopkeeper/archive/3-3-bump.zip
+   
+        https://github.com/vinsol-spree-contrib/theme-ScrollexTheme/archive/3-3-bump.zip
 
   5. Upload the theme's zip file.
 
