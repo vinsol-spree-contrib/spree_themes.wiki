@@ -30,6 +30,8 @@
    
         https://github.com/vinsol-spree-contrib/theme-ScrollexTheme/archive/3-3-bump.zip
 
+        https://github.com/vinsol-spree-contrib/theme-EStore/archive/3-3-stable.zip
+
   5. Upload the theme's zip file.
 
   6. After successful uploading, you will need to compile and publish the theme.
